@@ -1,0 +1,19 @@
+# ==========================================================
+# MySQL 专用配置：启动参数加上 --spring.profiles.active=mysql 生效
+# 使用前提：
+#   1. MySQL80 服务已启动
+#   2. 已执行 sql/schema-mysql.sql 建库建表（或让 JPA 自动建）
+#   3. 把 username / password 改成你本机的真实账号
+# ==========================================================
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/speakmate?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 请改成你的MySQL密码
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.MySQLDialect
+    open-in-view: false

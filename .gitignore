@@ -1,0 +1,9 @@
+data/
+*.db
+*.log
+build.log
+run.log
+target/
+frontend-demo/node_modules/
+frontend-demo/dist/
+.DS_Store

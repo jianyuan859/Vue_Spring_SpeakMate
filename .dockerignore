@@ -1,0 +1,8 @@
+target
+data
+.git
+.gitignore
+frontend-demo/node_modules
+frontend-demo/dist
+*.md
+*.bat

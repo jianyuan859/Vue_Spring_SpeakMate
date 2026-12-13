@@ -4,7 +4,8 @@
 #            并先执行 sql/schema-mysql.sql（见 application-mysql.yml）
 # ==========================================================
 server:
-  port: 8080
+  # 云平台（Render / CloudBase 等）会注入 PORT，本地没有该变量时回落到 8080
+  port: ${PORT:8080}
   servlet:
     encoding:
       charset: UTF-8
@@ -46,7 +47,7 @@ spring:
 
 # 大模型配置
 llm:
-  # mock：本地模拟回复（像人机，仅用于没 Key 时跑通链路）
+  # mock：内置离线引擎，不需要 Key 即可跑通全流程
   # api ：任意 OpenAI 兼容接口（智谱 glm-4-flash / DeepSeek / 硅基流动 / 通义百炼 等）
   #       也可以在网页「设置」里直接填 Key 和模型，改完即时生效，不用重启
   mode: mock

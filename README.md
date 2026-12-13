@@ -4,6 +4,12 @@
 
 后端 Spring Boot 3 + Spring Data JPA + H2（可切 MySQL），前端 Vue 3 + Vite，语音走浏览器原生 Web Speech API，对话走任意 OpenAI 兼容接口；不配 Key 时自动使用内置的离线对话引擎，开箱即跑。个人练手项目，用于作品展示，非生产级代码。
 
+## 在线演示
+
+https://vue-spring-speakmate-d9a35b5e685-1559218405.ap-shanghai.app.tcloudbase.com
+
+部署在腾讯云 CloudBase 云托管体验版：前端 `dist` 打包进 jar 的 `static` 目录，一个域名同时提供页面与 `/api` 接口。体验版到期（2027-06-13）后链接失效，届时按文末部署说明重建即可。
+
 ## 功能
 
 | 模块 | 说明 |

@@ -2,7 +2,7 @@ target
 data
 .git
 .gitignore
-frontend-demo/node_modules
-frontend-demo/dist
+frontend/node_modules
+frontend/dist
 *.md
 *.bat

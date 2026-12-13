@@ -4,6 +4,6 @@ data/
 build.log
 run.log
 target/
-frontend-demo/node_modules/
-frontend-demo/dist/
+frontend/node_modules/
+frontend/dist/
 .DS_Store

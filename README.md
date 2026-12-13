@@ -65,10 +65,10 @@ java -jar target\speakmate-1.0.0.jar
 
 ### 前端开发与构建
 
-前端源码在 `frontend-demo/`，构建产物需要同步进后端静态目录才会被打进 jar：
+前端源码在 `frontend/`，构建产物需要同步进后端静态目录才会被打进 jar：
 
 ```bat
-cd frontend-demo
+cd frontend
 npm install
 npm run build
 xcopy /E /Y dist\* ..\src\main\resources\static\
@@ -118,7 +118,7 @@ Vue_Spring_SpeakMate\
     application.yml           主配置（H2）
     application-mysql.yml     MySQL profile
     static\                   前端构建产物（打进 jar）
-  frontend-demo\              Vue 3 源码
+  frontend\              Vue 3 源码
     src\App.vue               外壳：导航 + 手机底栏 + 动态页面
     src\views\                Home / Chat / Mine / Transcript / Stats / Settings
     src\api.js store.js speech.js

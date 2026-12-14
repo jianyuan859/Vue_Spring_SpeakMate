@@ -46,7 +46,7 @@ https://vue-spring-speakmate-d9a35b5e685-1559218405.ap-shanghai.app.tcloudbase.c
 
 ### 一键启动
 
-双击根目录的 `run-demo.bat`，脚本依次完成：
+双击根目录的 `run.bat`，脚本依次完成：
 
 1. 清掉占用 8080 端口的旧 java 进程；
 2. 源码比 jar 新时自动执行 Maven 打包；
@@ -113,7 +113,7 @@ java -jar target\speakmate-1.0.0.jar --spring.profiles.active=mysql
 
 ```
 Vue_Spring_SpeakMate\
-  run-demo.bat                一键构建 + 启动 + 打开浏览器
+  run.bat                一键构建 + 启动 + 打开浏览器
   pom.xml                     单模块 Maven 工程（JDK 17）
   sql\schema-mysql.sql        MySQL 建表脚本
   src\main\java\com\speakmate\
